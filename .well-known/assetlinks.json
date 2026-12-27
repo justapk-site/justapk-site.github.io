@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.justapk_site.twa",
+    "sha256_cert_fingerprints": ["02:0F:46:70:62:B1:F8:94:BC:5C:05:7F:D7:B9:DA:AC:F3:55:68:6D:1A:59:D7:A9:F9:C2:5B:2B:A2:52:3C:B3"]
+  }
+}]
